@@ -12,8 +12,8 @@ dist
 dist-ssr
 *.local
 
-*.config
-package
+vite.config.js
+package*.json
 
 # Editor directories and files
 .vscode/*
